@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jorge & Carla — Vamos Noivar! | 28 de Novembro de 2026</title>
+    <meta name="description" content="Convite digital de noivado de Jorge & Carla. Junte-se a nós neste dia especial — 28 de Novembro de 2026.">
+    <meta name="theme-color" content="#0B1F33">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ════════════════════════════════════════ -->
+    <!-- LOADING SCREEN                          -->
+    <!-- ════════════════════════════════════════ -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="monogram-ring">
+                <svg viewBox="0 0 200 200" class="monogram-circle">
+                    <circle cx="100" cy="100" r="90" fill="none" stroke="#C9A66B" stroke-width="1" stroke-dasharray="4 6" class="ring-outer"/>
+                    <circle cx="100" cy="100" r="80" fill="none" stroke="#C9A66B" stroke-width="0.5" class="ring-inner"/>
+                </svg>
+            </div>
+            <div class="monogram-text">
+                <span class="monogram-j">J</span>
+                <span class="monogram-amp">&</span>
+                <span class="monogram-c">C</span>
+            </div>
+            <div class="loading-bar-container">
+                <div class="loading-bar"></div>
+            </div>
+            <p class="loading-tagline">Preparando o nosso convite...</p>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- MUSIC TOGGLE                            -->
+    <!-- ════════════════════════════════════════ -->
+    <button id="music-toggle" class="music-toggle" aria-label="Ligar/Desligar música">
+        <svg class="music-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M9 18V5l12-2v13"/>
+            <circle cx="6" cy="18" r="3"/>
+            <circle cx="18" cy="16" r="3"/>
+        </svg>
+        <div class="music-bars">
+            <span></span><span></span><span></span><span></span>
+        </div>
+    </button>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- NAVIGATION                              -->
+    <!-- ════════════════════════════════════════ -->
+    <nav id="main-nav" class="main-nav">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">J & C</a>
+            <button class="nav-menu-btn" id="nav-menu-btn" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#countdown">Contagem</a></li>
+                <li><a href="#historia">Nossa História</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#detalhes">Evento</a></li>
+                <li><a href="#localizacao">Local</a></li>
+                <li><a href="#rsvp">Confirmar</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Side navigation dots -->
+    <div class="side-nav" id="side-nav">
+        <a href="#hero" class="side-dot active" data-section="hero" aria-label="Topo"></a>
+        <a href="#countdown" class="side-dot" data-section="countdown" aria-label="Contagem"></a>
+        <a href="#historia" class="side-dot" data-section="historia" aria-label="História"></a>
+        <a href="#galeria" class="side-dot" data-section="galeria" aria-label="Galeria"></a>
+        <a href="#detalhes" class="side-dot" data-section="detalhes" aria-label="Detalhes"></a>
+        <a href="#localizacao" class="side-dot" data-section="localizacao" aria-label="Local"></a>
+        <a href="#rsvp" class="side-dot" data-section="rsvp" aria-label="RSVP"></a>
+    </div>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- HERO SECTION                            -->
+    <!-- ════════════════════════════════════════ -->
+    <section id="hero" class="hero-section">
+        <div class="hero-parallax" id="hero-parallax">
+            <img src="images/hero.jpg" alt="Jorge & Carla" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-ornament-top">
+                <svg viewBox="0 0 200 30" class="ornament-svg">
+                    <path d="M0,15 Q50,0 100,15 Q150,30 200,15" fill="none" stroke="#C9A66B" stroke-width="0.8"/>
+                </svg>
+            </div>
+            <p class="hero-subtitle fade-in-up">Com muito amor</p>
+            <h1 class="hero-names fade-in-up delay-1">
+                <span class="name-jorge">Jorge</span>
+                <span class="name-amp">&</span>
+                <span class="name-carla">Carla</span>
+            </h1>
+            <p class="hero-tagline fade-in-up delay-2">Vamos Noivar</p>
+            <div class="hero-date fade-in-up delay-3">
+                <div class="date-line"></div>
+                <span>28 de Novembro de 2026</span>
+                <div class="date-line"></div>
+            </div>
+            <div class="hero-ornament-bottom">
+                <svg viewBox="0 0 200 30" class="ornament-svg">
+                    <path d="M0,15 Q50,30 100,15 Q150,0 200,15" fill="none" stroke="#C9A66B" stroke-width="0.8"/>
+                </svg>
+            </div>
+            <a href="#countdown" class="hero-scroll-cta fade-in-up delay-4">
+                <span>Descubra mais</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="scroll-arrow">
+                    <path d="M12 5v14M5 12l7 7 7-7"/>
+                </svg>
+            </a>
+        </div>
+        <!-- Floating petals decoration -->
+        <div class="floating-petals" aria-hidden="true">
+            <div class="petal petal-1"></div>
+            <div class="petal petal-2"></div>
+            <div class="petal petal-3"></div>
+            <div class="petal petal-4"></div>
+            <div class="petal petal-5"></div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- COUNTDOWN SECTION                       -->
+    <!-- ════════════════════════════════════════ -->
+    <section id="countdown" class="countdown-section">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="botanical-decoration left">
+                    <svg viewBox="0 0 80 120" class="botanical-svg">
+                        <path d="M40,120 Q30,80 20,60 Q10,40 25,20 Q35,5 40,0" fill="none" stroke="#C9A66B" stroke-width="0.8"/>
+                        <path d="M40,80 Q25,70 15,55" fill="none" stroke="#C9A66B" stroke-width="0.6"/>
+                        <path d="M40,60 Q55,50 60,35" fill="none" stroke="#C9A66B" stroke-width="0.6"/>
+                        <ellipse cx="15" cy="52" rx="8" ry="12" fill="none" stroke="#C9A66B" stroke-width="0.5" transform="rotate(-30 15 52)"/>
+                        <ellipse cx="62" cy="32" rx="8" ry="12" fill="none" stroke="#C9A66B" stroke-width="0.5" transform="rotate(30 62 32)"/>
+                    </svg>
+                </div>
+                <div class="header-text">
+                    <p class="section-subtitle reveal">Faltam</p>
+                    <h2 class="section-title reveal">Para o Grande Dia</h2>
+                </div>
+                <div class="botanical-decoration right">
+                    <svg viewBox="0 0 80 120" class="botanical-svg">
+                        <path d="M40,120 Q50,80 60,60 Q70,40 55,20 Q45,5 40,0" fill="none" stroke="#C9A66B" stroke-width="0.8"/>
+                        <path d="M40,80 Q55,70 65,55" fill="none" stroke="#C9A66B" stroke-width="0.6"/>
+                        <path d="M40,60 Q25,50 20,35" fill="none" stroke="#C9A66B" stroke-width="0.6"/>
+                        <ellipse cx="65" cy="52" rx="8" ry="12" fill="none" stroke="#C9A66B" stroke-width="0.5" transform="rotate(30 65 52)"/>
+                        <ellipse cx="18" cy="32" rx="8" ry="12" fill="none" stroke="#C9A66B" stroke-width="0.5" transform="rotate(-30 18 32)"/>
+                    </svg>
+                </div>
+            </div>
+            <div class="countdown-grid reveal">
+                <div class="countdown-item">
+                    <div class="countdown-frame">
+                        <span class="countdown-number" id="countdown-days">000</span>
+                    </div>
+                    <span class="countdown-label">Dias</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-item">
+                    <div class="countdown-frame">
+                        <span class="countdown-number" id="countdown-hours">00</span>
+                    </div>
+                    <span class="countdown-label">Horas</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-item">
+                    <div class="countdown-frame">
+                        <span class="countdown-number" id="countdown-minutes">00</span>
+                    </div>
+                    <span class="countdown-label">Minutos</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-item">
+                    <div class="countdown-frame">
+                        <span class="countdown-number" id="countdown-seconds">00</span>
+                    </div>
+                    <span class="countdown-label">Segundos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- NOSSA HISTÓRIA                          -->
+    <!-- ════════════════════════════════════════ -->
+    <section id="historia" class="historia-section">
+        <div class="section-container">
+            <div class="section-header">
+                <p class="section-subtitle reveal">O nosso percurso</p>
+                <h2 class="section-title reveal">Nossa História</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-line"></div>
+
+                <div class="timeline-item reveal" data-year="2020">
+                    <div class="timeline-dot">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.5">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2020</span>
+                        <h3 class="timeline-title">Nos Conhecemos</h3>
+                        <p class="timeline-text">Um encontro inesperado que mudou as nossas vidas para sempre. Um café, uma conversa e o começo de tudo.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal" data-year="2022">
+                    <div class="timeline-dot">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.5">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2022</span>
+                        <h3 class="timeline-title">Nos Apaixonámos</h3>
+                        <p class="timeline-text">Viagens, aventuras e muitos sonhos juntos. O amor cresceu a cada dia e tornou-se o nosso maior tesouro.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal" data-year="2025">
+                    <div class="timeline-dot">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 8v4l3 3"/>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2025</span>
+                        <h3 class="timeline-title">O Pedido</h3>
+                        <p class="timeline-text">Um momento mágico, um "sim" cheio de emoção. E agora, empieza a nossa melhor história juntos.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal" data-year="2026">
+                    <div class="timeline-dot">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.5">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2026</span>
+                        <h3 class="timeline-title">Decidimos Noivar</h3>
+                        <p class="timeline-text">E agora, começa o nosso melhor capítulo. Queremos que sejas parte deste dia tão especial!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- GALERIA DE FOTOS                        -->
+    <!-- ════════════════════════════════════════ -->
+    <section id="galeria" class="galeria-section">
+        <div class="section-container">
+            <div class="section-header">
+                <p class="section-subtitle reveal">Momentos especiais</p>
+                <h2 class="section-title reveal">Galeria</h2>
+            </div>
+            <div class="gallery-grid reveal">
+                <div class="gallery-item gallery-item-tall" data-index="0">
+                    <img src="images/hero.jpg" alt="Jorge & Carla" loading="lazy">
+                    <div class="gallery-overlay">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+                            <path d="M11 8v6M8 11h6"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="1">
+                    <img src="images/gallery1.jpg" alt="Jorge & Carla" loading="lazy">
+                    <div class="gallery-overlay">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+                            <path d="M11 8v6M8 11h6"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="2">
+                    <img src="images/gallery2.jpg" alt="Jorge & Carla" loading="lazy">
+                    <div class="gallery-overlay">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+                            <path d="M11 8v6M8 11h6"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-wide" data-index="3">
+                    <img src="images/gallery3.jpg" alt="Jorge & Carla" loading="lazy">
+                    <div class="gallery-overlay">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+                            <path d="M11 8v6M8 11h6"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="4">
+                    <img src="images/gallery4.jpg" alt="Jorge & Carla" loading="lazy">
+                    <div class="gallery-overlay">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+                            <path d="M11 8v6M8 11h6"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="5">
+                    <img src="images/gallery5.jpg" alt="Jorge & Carla" loading="lazy">
+                    <div class="gallery-overlay">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+                            <path d="M11 8v6M8 11h6"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Visualização de foto">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Fechar">&times;</button>
+        <button class="lightbox-prev" id="lightbox-prev" aria-label="Anterior">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <button class="lightbox-next" id="lightbox-next" aria-label="Próxima">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+        <img id="lightbox-img" class="lightbox-img" src="" alt="Foto ampliada">
+    </div>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- DETALHES DO EVENTO                      -->
+    <!-- ════════════════════════════════════════ -->
+    <section id="detalhes" class="detalhes-section">
+        <div class="section-container">
+            <div class="section-header">
+                <p class="section-subtitle reveal">Informações</p>
+                <h2 class="section-title reveal">Detalhes do Evento</h2>
+            </div>
+            <div class="event-date-card reveal">
+                <div class="event-date-number">28</div>
+                <div class="event-date-info">
+                    <span class="event-month">Novembro</span>
+                    <span class="event-year-text">2026</span>
+                </div>
+                <div class="event-day-line"></div>
+                <span class="event-day-name">Sábado • 18:00h</span>
+            </div>
+
+            <div class="event-cards reveal">
+                <div class="event-card">
+                    <div class="event-card-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="#C9A66B" stroke-width="1.5">
+                            <circle cx="24" cy="12" r="6"/>
+                            <path d="M12 44V38a12 12 0 0 1 24 0v6"/>
+                            <path d="M24 18v8"/>
+                            <path d="M20 22h8"/>
+                        </svg>
+                    </div>
+                    <h3 class="event-card-title">Cerimónia</h3>
+                    <p class="event-card-time">18:00h</p>
+                </div>
+                <div class="event-card">
+                    <div class="event-card-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="#C9A66B" stroke-width="1.5">
+                            <path d="M8 36h32M12 36V24l12-8 12 8v12"/>
+                            <circle cx="24" cy="28" r="4"/>
+                            <path d="M6 40h36"/>
+                        </svg>
+                    </div>
+                    <h3 class="event-card-title">Cocktail</h3>
+                    <p class="event-card-time">19:30h</p>
+                </div>
+                <div class="event-card">
+                    <div class="event-card-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="#C9A66B" stroke-width="1.5">
+                            <path d="M14 8h20l-2 16H16L14 8z"/>
+                            <path d="M16 24h16v4H16z"/>
+                            <path d="M20 28v8M28 28v8"/>
+                            <path d="M12 36h24"/>
+                        </svg>
+                    </div>
+                    <h3 class="event-card-title">Jantar</h3>
+                    <p class="event-card-time">20:30h</p>
+                </div>
+                <div class="event-card">
+                    <div class="event-card-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="#C9A66B" stroke-width="1.5">
+                            <circle cx="24" cy="16" r="4"/>
+                            <path d="M24 20v6"/>
+                            <path d="M16 38c0-6 3-10 8-12M32 38c0-6-3-10-8-12"/>
+                            <path d="M18 28l6 4 6-4"/>
+                            <path d="M10 42h28"/>
+                        </svg>
+                    </div>
+                    <h3 class="event-card-title">Festa</h3>
+                    <p class="event-card-time">22:00h</p>
+                </div>
+            </div>
+
+            <!-- Dress Code -->
+            <div class="dresscode-card reveal">
+                <h3 class="dresscode-title">Código de Vestimenta</h3>
+                <p class="dresscode-label">FORMAL</p>
+                <div class="dresscode-colors">
+                    <span class="color-dot" style="background:#0B1F33" title="Azul-marinho"></span>
+                    <span class="color-dot" style="background:#2C3E50" title="Azul escuro"></span>
+                    <span class="color-dot" style="background:#5D6D7E" title="Cinza azulado"></span>
+                    <span class="color-dot" style="background:#C9A66B" title="Dourado"></span>
+                    <span class="color-dot" style="background:#F5EFE6" title="Creme"></span>
+                    <span class="color-dot" style="background:#1a1a2e" title="Preto"></span>
+                </div>
+                <p class="dresscode-note">Elegância em cada detalhe</p>
+            </div>
+
+            <!-- Monogram divider -->
+            <div class="monogram-divider reveal">
+                <div class="divider-line"></div>
+                <div class="monogram-badge">
+                    <span>J</span><em>&</em><span>C</span>
+                </div>
+                <div class="divider-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- LOCALIZAÇÃO                             -->
+    <!-- ════════════════════════════════════════ -->
+    <section id="localizacao" class="localizacao-section">
+        <div class="section-container">
+            <div class="section-header">
+                <p class="section-subtitle reveal">Onde nos encontrar</p>
+                <h2 class="section-title reveal">Localização</h2>
+            </div>
+            <div class="location-card reveal">
+                <div class="location-info">
+                    <div class="location-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.5">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                    </div>
+                    <h3 class="location-name">Restaurante Spazio Verde</h3>
+                    <p class="location-address">R. Barão de Adolpho, 150<br>Jardim Paulista, Maputo</p>
+                    <a href="https://maps.google.com/?q=Restaurante+Spazio+Verde+Maputo" target="_blank" rel="noopener" class="btn-map">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        Como Chegar
+                    </a>
+                </div>
+                <div class="location-map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3587.6!2d32.58!3d-25.97!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDU4JzEyLjAiUyAzMsKwMzQnNDguMCJF!5e0!3m2!1spt!2smz!4v1"
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Localização do evento">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- RSVP                                    -->
+    <!-- ════════════════════════════════════════ -->
+    <section id="rsvp" class="rsvp-section">
+        <div class="section-container">
+            <div class="section-header">
+                <p class="section-subtitle reveal">A sua presença é o melhor presente</p>
+                <h2 class="section-title reveal">Confirmar Presença</h2>
+            </div>
+            <div class="rsvp-card reveal">
+                <p class="rsvp-intro">A sua confirmação é muito importante para nós.</p>
+                <form id="rsvp-form" class="rsvp-form" onsubmit="return false;">
+                    <div class="form-group">
+                        <label for="rsvp-name">O seu nome</label>
+                        <input type="text" id="rsvp-name" name="name" placeholder="Escreva o seu nome completo" required autocomplete="name">
+                    </div>
+                    <div class="form-group">
+                        <label for="rsvp-guests">Número de acompanhantes</label>
+                        <div class="guest-counter">
+                            <button type="button" class="counter-btn" id="guest-minus" aria-label="Menos">−</button>
+                            <input type="number" id="rsvp-guests" name="guests" value="0" min="0" max="10" readonly>
+                            <button type="button" class="counter-btn" id="guest-plus" aria-label="Mais">+</button>
+                        </div>
+                    </div>
+                    <button type="button" id="rsvp-submit" class="btn-rsvp">
+                        <svg viewBox="0 0 24 24" fill="currentColor" class="whatsapp-icon">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                        Confirmar Presença via WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- SUGESTÃO DE PRESENTE                    -->
+    <!-- ════════════════════════════════════════ -->
+    <section id="presente" class="presente-section">
+        <div class="section-container">
+            <div class="section-header">
+                <p class="section-subtitle reveal">Carinho que vem do coração</p>
+                <h2 class="section-title reveal">Sugestão de Presente</h2>
+            </div>
+            <div class="presente-card reveal">
+                <div class="presente-icon">
+                    <svg viewBox="0 0 64 64" fill="none" stroke="#C9A66B" stroke-width="1.5">
+                        <rect x="8" y="28" width="48" height="28" rx="3"/>
+                        <rect x="4" y="20" width="56" height="12" rx="3"/>
+                        <path d="M32 20v36"/>
+                        <path d="M32 20c-4-8-16-12-16-4s12 4 16 4"/>
+                        <path d="M32 20c4-8 16-12 16-4s-12 4-16 4"/>
+                    </svg>
+                </div>
+                <p class="presente-text">A sua presença é o nosso melhor presente, mas se desejar ter um detalhe connosco, deixamos aqui a nossa sugestão.</p>
+                <div class="presente-qr">
+                    <div class="qr-placeholder">
+                        <svg viewBox="0 0 100 100" class="qr-svg">
+                            <!-- Simplified QR pattern -->
+                            <rect x="10" y="10" width="25" height="25" fill="#0B1F33" rx="2"/>
+                            <rect x="65" y="10" width="25" height="25" fill="#0B1F33" rx="2"/>
+                            <rect x="10" y="65" width="25" height="25" fill="#0B1F33" rx="2"/>
+                            <rect x="15" y="15" width="15" height="15" fill="#F5EFE6" rx="1"/>
+                            <rect x="70" y="15" width="15" height="15" fill="#F5EFE6" rx="1"/>
+                            <rect x="15" y="70" width="15" height="15" fill="#F5EFE6" rx="1"/>
+                            <rect x="19" y="19" width="7" height="7" fill="#0B1F33"/>
+                            <rect x="74" y="19" width="7" height="7" fill="#0B1F33"/>
+                            <rect x="19" y="74" width="7" height="7" fill="#0B1F33"/>
+                            <rect x="40" y="10" width="5" height="5" fill="#0B1F33"/>
+                            <rect x="50" y="10" width="5" height="5" fill="#0B1F33"/>
+                            <rect x="40" y="20" width="5" height="5" fill="#0B1F33"/>
+                            <rect x="10" y="40" width="5" height="5" fill="#0B1F33"/>
+                            <rect x="20" y="45" width="5" height="5" fill="#0B1F33"/>
+                            <rect x="40" y="40" width="5" height="5" fill="#0B1F33"/>
+                            <rect x="50" y="45" width="5" height="5" fill="#0B1F33"/>
+                            <rect x="60" y="40" width="5" height="5" fill="#0B1F33"/>
+                            <rect x="45" y="55" width="5" height="5" fill="#0B1F33"/>
+                            <rect x="55" y="55" width="5" height="5" fill="#0B1F33"/>
+                            <rect x="65" y="65" width="5" height="5" fill="#0B1F33"/>
+                            <rect x="75" y="75" width="5" height="5" fill="#0B1F33"/>
+                            <rect x="85" y="65" width="5" height="5" fill="#0B1F33"/>
+                            <rect x="65" y="85" width="5" height="5" fill="#0B1F33"/>
+                            <rect x="80" y="80" width="5" height="5" fill="#0B1F33"/>
+                        </svg>
+                    </div>
+                    <p class="qr-label">M-Pesa</p>
+                </div>
+                <div class="presente-details">
+                    <p><strong>M-Pesa:</strong> +258 84 695 1222</p>
+                    <p class="presente-name">Jorge & Carla</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- RODAPÉ                                  -->
+    <!-- ════════════════════════════════════════ -->
+    <footer id="footer" class="footer-section">
+        <div class="footer-ornament">
+            <svg viewBox="0 0 300 40" class="ornament-svg footer-orn">
+                <path d="M0,20 Q75,0 150,20 Q225,40 300,20" fill="none" stroke="#C9A66B" stroke-width="0.6"/>
+                <path d="M0,20 Q75,40 150,20 Q225,0 300,20" fill="none" stroke="#C9A66B" stroke-width="0.6" opacity="0.4"/>
+            </svg>
+        </div>
+        <div class="footer-content">
+            <p class="footer-quote">"O amor não se vê com os olhos, mas com o coração."</p>
+            <h2 class="footer-names">Jorge & Carla</h2>
+            <p class="footer-date">28 · 11 · 2026</p>
+            <div class="footer-hearts">
+                <svg viewBox="0 0 24 24" fill="#C9A66B" class="footer-heart">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Convite digital feito com carinho</p>
+        </div>
+    </footer>
+
+    <!-- Hidden audio element -->
+    <audio id="bg-music" loop preload="none">
+        <!-- User can add their own romantic music file here -->
+        <source src="music/background.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
